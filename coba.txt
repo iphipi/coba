@@ -2,3 +2,5 @@ coba dulu dari wpu
       belajar git 
       belajar git hub
 setelah ini mau ambil coding dr sini
+ini yang ditambah dari vs code
+next baris
